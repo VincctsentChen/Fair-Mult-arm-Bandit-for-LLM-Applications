@@ -1,0 +1,11 @@
+data/raw/
+data/processed/*.csv
+data/processed/*.jsonl
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.csv
+*.csv.gz
+*.parquet
+*.pkl
+*.pickle

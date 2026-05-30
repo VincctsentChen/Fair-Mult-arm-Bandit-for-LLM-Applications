@@ -1,0 +1,23 @@
+
+# Large data files
+data/raw/
+data/processed/*.csv
+data/processed/*.jsonl
+*.csv
+*.csv.gz
+*.parquet
+*.pkl
+*.pickle
+.ipynb_checkpoints/
+
+# Local/system files
+.DS_Store
+.mplcache/
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Outputs/results
+Results/
